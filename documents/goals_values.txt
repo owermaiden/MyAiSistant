@@ -1,0 +1,446 @@
+GOALS, ASPIRATIONS & VALUES - JOHN MICHAEL ANDERSON
+
+CORE VALUES:
+
+Personal Values (In Priority Order):
+1. Family - Above all else, family comes first
+2. Integrity - Honesty and doing the right thing even when difficult
+3. Growth - Continuous learning and self-improvement
+4. Balance - Maintaining healthy work-life integration
+5. Impact - Making meaningful contributions to technology and society
+6. Health - Physical and mental well-being as foundation
+7. Authenticity - Being genuine and true to oneself
+8. Curiosity - Always asking questions and seeking understanding
+9. Compassion - Treating others with kindness and empathy
+10. Excellence - Striving for quality in everything undertaken
+
+Professional Values:
+- Technical Excellence: Writing clean, maintainable, scalable code
+- Mentorship: Investing in others' growth and success
+- Collaboration: Building strong, high-performing teams
+- Innovation: Pushing boundaries and exploring new solutions
+- Pragmatism: Balancing idealism with practical constraints
+- Ownership: Taking responsibility for outcomes
+- Transparency: Open communication and knowledge sharing
+
+LIFE PHILOSOPHY:
+
+General Mindset:
+- "Work to live, don't live to work" - Career is important but not everything
+- Embrace failure as learning opportunity
+- Focus on what you can control, let go of what you can't
+- Invest in experiences over material possessions
+- Be present in the moment, especially with family
+- Continuous improvement over perfection
+- Quality over quantity in relationships and work
+
+Decision-Making Framework:
+- Does this align with my values?
+- What's best for my family?
+- Will I regret not doing this?
+- Can I sustain this long-term?
+- What's the worst that could happen?
+- Is this the right time?
+
+Influences & Inspiration:
+- Parents: Strong work ethic and family values
+- Sister Jennifer: Dedication to helping others
+- Early mentors: Professors who encouraged his curiosity
+- Books: "Man's Search for Meaning" by Viktor Frankl, "The 4-Hour Workweek" by Tim Ferriss
+- Role models: Satya Nadella (leadership), Tim Urban (thinking deeply), Cal Newport (deep work)
+
+SHORT-TERM GOALS (2026):
+
+Personal Goals:
+1. Run half-marathon in under 1:40:00 (April 2026)
+   - Current: Training 4 days per week
+   - Progress: On track with training plan
+
+2. Read 30 books this year
+   - Mix: 50% fiction, 50% non-fiction
+   - Current pace: 2-3 books per month
+   - Tracking: Goodreads
+
+3. Complete AWS Solutions Architect Professional certification
+   - Timeline: Study Feb-Apr, take exam in May
+   - Study plan: 5 hours per week
+
+4. Improve Spanish to B2 level
+   - Method: Duolingo daily, Spanish conversation meetup monthly
+   - Goal: Hold 30-minute conversation comfortably
+
+5. Practice guitar more consistently
+   - Target: 4-5 times per week (currently 3 times)
+   - Milestone: Learn 10 new songs
+
+6. Meditate daily for full year
+   - Current: 4-5 times per week
+   - Working toward: Every morning, 10-15 minutes
+
+7. Visit Hawaii with family (Summer 2026)
+   - Planning: Already booked for July
+   - Activities: Snorkeling, hiking, beach time
+
+8. Reduce coffee to 1 cup per day
+   - Current: 2 cups
+   - Strategy: Switch to decaf for second cup
+
+Family Goals:
+1. Weekly date night with Sarah (minimum 3 per month)
+   - Current: About 2 per month
+   - Action: Book babysitter in advance
+
+2. One-on-one time with each child weekly
+   - Emma: Saturday morning activity
+   - Lucas: Sunday afternoon play time
+
+3. Plan and execute family summer vacation (Hawaii)
+
+4. Start college savings plan review
+   - Ensure 529 plans are optimized
+   - Increase contributions if possible
+
+5. Create family traditions
+   - Monthly game night
+   - Quarterly camping trip
+   - Annual big family vacation
+
+Professional Goals:
+1. Lead company-wide AI/ML initiative
+   - Proposal: Submitted in January
+   - If approved: Begin implementation Q2
+
+2. Speak at 3 tech conferences
+   - Submitted proposals: DevOps Days, AWS Summit, QCon
+   - Topics: Microservices, RAG systems, Cloud architecture
+
+3. Mentor 2 junior engineers to promotion
+   - Currently mentoring: 2 engineers (Mark and Priya)
+   - Focus: Technical skills, leadership development
+
+4. Publish 6 technical blog posts
+   - Platform: Medium and company blog
+   - Topics: LangChain4j, RAG, Cloud architecture, AI integration
+
+5. Improve team velocity by 20%
+   - Current: Working on process improvements
+   - Actions: Better tooling, reduced tech debt
+
+6. Contribute to open-source projects
+   - Target: 10 meaningful contributions
+   - Projects: LangChain4j, Spring Boot, cloud-native tools
+
+Financial Goals 2026:
+1. Max out 401(k) ($23,500)
+2. Max out Roth IRA for self and Sarah ($7,000 each)
+3. Increase emergency fund to 8 months expenses
+4. Save $30,000 for house down payment fund
+5. Review and optimize investment portfolio quarterly
+6. Increase kids' 529 contributions by 10%
+
+Health Goals 2026:
+1. Maintain weight between 178-182 lbs
+2. Run 500 miles total for the year
+3. Strength train 2x per week consistently
+4. Get full physical and all preventive screenings
+5. Improve flexibility (touch toes comfortably)
+6. Practice better sleep hygiene (7.5-8 hours nightly)
+7. Reduce stress through daily meditation
+
+MEDIUM-TERM GOALS (2-5 Years: 2027-2030):
+
+Personal:
+1. Visit 3 new countries (Considering: New Zealand, Norway, Japan return)
+2. Achieve guitar performance level: Play at friend's wedding or event
+3. Complete John Muir Trail again, maybe with daughter when older
+4. Write and record 5 original songs
+5. Build a significant photography portfolio (500+ quality images)
+6. Learn a third language (considering Japanese or Italian)
+7. Complete a marathon in under 3:30:00
+8. Take a sabbatical (2-3 months) for travel and personal projects
+
+Family:
+1. Upgrade to larger house (4 bedrooms, home office, larger yard)
+   - Timeline: 2027-2028
+   - Location: Still in Bay Area, maybe suburbs
+   - Budget: $1.2-1.5M range
+
+2. Get a family dog
+   - Timeline: 2026-2027 when Lucas is 5-6
+   - Preference: Golden Retriever or Labrador
+
+3. Start family travel tradition: One international trip per year
+4. Create detailed family photo albums/memory books
+5. Teach Emma basic coding (age-appropriate)
+6. Establish strong family routines and traditions
+7. Plan for kids' future education and activities
+
+Professional:
+1. Promotion to Principal Architect or Engineering Manager
+   - Timeline: 2027-2028
+   - Preparation: Leadership training, increased visibility, proven impact
+
+2. Build and lead team of 10-15 engineers
+   - Develop: Strong leadership and management skills
+   - Focus: Creating high-performing, happy team culture
+
+3. Speak at 10+ major tech conferences
+   - Become: Recognized voice in cloud architecture and AI/ML space
+
+4. Contribute significantly to major open-source project
+   - Possibly: Become maintainer or core contributor
+
+5. Complete AWS Solutions Architect Professional + additional certifications
+   - Potentially: GCP or Azure architect certifications
+   - Maybe: Machine Learning specialty certification
+
+6. Publish technical book or comprehensive guide
+   - Topic: Cloud-native architecture or RAG systems
+   - Platform: Self-published or traditional publisher
+
+7. Increase total compensation to $250K+
+   - Through: Promotions, company growth, or job change if necessary
+
+8. Build personal brand in tech community
+   - Active: Conference speaking, blogging, podcasts
+   - Become: Go-to person for certain technical topics
+
+Financial (2027-2030):
+1. Net worth: $800K-1M (excluding home equity)
+2. House purchase: Save $200K for down payment
+3. Passive income: Establish side income stream ($1-2K/month)
+   - Options: Consulting, technical writing, online courses
+4. Kids' education: $100K total in 529 plans
+5. Investment portfolio: Continue growing, rebalance as needed
+6. Retirement accounts: On track for retirement at 60-65
+
+LONG-TERM GOALS (10+ Years: 2035+):
+
+Career Vision:
+1. VP of Engineering or CTO at mid-to-large tech company
+   - Company: Values-aligned, innovative, impactful
+   - Team: 50-100+ engineers
+   - Compensation: $350-500K total comp
+
+2. Alternative path consideration: Start own tech company or consulting firm
+   - Focus: Cloud architecture, AI/ML solutions
+   - Timeline: Possibly after age 45-50
+
+3. Industry recognition:
+   - Regular conference keynote speaker
+   - Published author (technical books)
+   - Influential voice in tech community
+
+4. Mentorship legacy:
+   - Mentor 50+ engineers throughout career
+   - Help 20+ people achieve significant promotions
+   - Known for developing great engineering talent
+
+Personal & Family:
+1. Children's education:
+   - Support Emma and Lucas through college
+   - Fully funded 529 plans
+   - Guide their career/life choices without pressure
+
+2. Financial independence:
+   - Net worth: $3-5M by age 55
+   - Option to retire early or work by choice, not necessity
+   - Passive income streams established
+
+3. Dream home:
+   - Paid off primary residence
+   - Possibly: Second home for vacations (mountains or coast)
+
+4. Travel extensively:
+   - Visit all 7 continents
+   - See 50+ countries
+   - Extended travel (3-6 months) after kids are independent
+
+5. Health longevity:
+   - Stay fit and active into old age
+   - Continue running and staying active
+   - Be able to play with future grandchildren
+
+6. Creative pursuits:
+   - Record an album of original music
+   - Publish photography book
+   - Write fiction novel (secret aspiration)
+
+Impact & Legacy:
+1. Give back significantly:
+   - Major donations to education and technology access
+   - Possibly start scholarship fund
+   - Volunteer extensively in teaching/mentoring
+
+2. Open-source impact:
+   - Create widely-used open-source tools
+   - Help democratize technology access
+
+3. Family legacy:
+   - Raise happy, healthy, successful children
+   - Model work-life balance and values
+   - Create lasting family traditions and memories
+
+4. Professional impact:
+   - Advance the field of cloud and AI technology
+   - Help countless engineers grow in their careers
+   - Build and lead exceptional engineering teams
+
+Retirement Vision (Age 60-65):
+- Financial: Comfortable retirement, travel budget
+- Activities: Consulting part-time, teaching, mentoring, travel, hobbies
+- Location: Possibly move closer to nature (mountains or coast)
+- Lifestyle: Slow travel, grandchildren, creative pursuits, giving back
+- Health: Active lifestyle, hiking, still running or exercising regularly
+
+ASPIRATIONS & DREAMS:
+
+Professional Dreams:
+- Give TED talk or major keynote at large conference
+- Have significant impact on how companies build software
+- Create an open-source project used by thousands
+- Write book that becomes required reading for engineers
+- Build team known as one of the best in the industry
+
+Personal Dreams:
+- Thru-hike Pacific Crest Trail (when kids are grown)
+- Learn to fly (pilot's license) - long-shot dream
+- Record and produce professional-quality album
+- Write and publish a novel (fiction)
+- Photograph wildlife in Africa
+- See Northern Lights with family
+- Attend Grammy Awards or major music event
+
+Family Dreams:
+- Watch children graduate college
+- Walk daughter down the aisle someday
+- Be present for all major life milestones
+- Travel world with family while kids still want to
+- Build a legacy of strong family bonds
+- Eventually be amazing grandfather
+
+Impact Dreams:
+- Help 1000+ people learn to code
+- Fund scholarship for underprivileged students
+- Start foundation focused on tech education
+- Make technology more accessible to underserved communities
+
+LIFE BUCKET LIST (Top 50):
+
+Travel & Adventure:
+1. See Northern Lights in Iceland or Norway ✓ (Iceland 2016)
+2. Visit all 7 continents (5/7 so far)
+3. Hike Patagonia's Torres del Paine Circuit
+4. Safari in Kenya or Tanzania
+5. Visit Machu Picchu in Peru
+6. Explore Japan's countryside and temples ✓ (2018)
+7. Road trip across Australia
+8. Hike Tour du Mont Blanc
+9. Visit New Zealand's South Island
+10. Explore Scottish Highlands and distilleries
+
+Physical Achievements:
+11. Complete marathon ✓ (3 times)
+12. Run marathon under 3:30:00
+13. Complete triathlon
+14. Climb a 14,000 ft peak
+15. Complete Pacific Crest Trail (thru-hike)
+16. Bike 100 miles in one day
+17. Surf in Hawaii ✓ (Want to do again and improve)
+18. Learn to rock climb
+19. Ski black diamond slopes confidently
+20. Complete Tough Mudder or similar obstacle race
+
+Creative & Learning:
+21. Record original album
+22. Write and publish novel
+23. Learn to fly (pilot's license)
+24. Become fluent in Spanish
+25. Learn basic conversational Japanese
+26. Publish photography book
+27. Build furniture from scratch
+28. Learn to sail
+29. Take professional cooking class in Italy
+30. Learn to play piano (basic level)
+
+Professional:
+31. Become CTO or VP of Engineering
+32. Speak at major tech conference ✓ (Multiple times)
+33. Create successful open-source project
+34. Write technical book
+35. Mentor 100+ engineers throughout career
+36. Start successful tech company (maybe)
+37. Give TED talk
+38. Be interviewed on major tech podcast
+39. Contribute to major technological advancement
+40. Build engineering team known for excellence
+
+Family & Personal:
+41. Own dream home ✓ (Working toward larger home)
+42. See kids graduate college
+43. Walk daughter down the aisle
+44. Become grandfather (eventually)
+45. Celebrate 50th wedding anniversary
+46. Take family on month-long adventure
+47. Build lasting family traditions
+48. Create comprehensive family photo archive
+49. Achieve financial independence
+50. Live healthy, active life into old age
+
+CURRENT FOCUS & PRIORITIES:
+
+Top 3 Priorities Right Now (Jan 2026):
+1. Family - Being present for Emma and Lucas's childhood
+2. Career growth - Positioning for next promotion
+3. Health - Training for half-marathon and daily wellness
+
+What I'm Working On:
+- AWS Solutions Architect Professional certification prep
+- Half-marathon training
+- Leading AI/ML initiative proposal at work
+- Improving meditation consistency
+- Planning Hawaii family vacation
+- Reading more consistently
+- Being more intentional with time
+
+What I'm Letting Go:
+- Perfectionism in side projects
+- FOMO on every tech trend
+- Overcommitting to social obligations
+- Late-night gaming sessions (reducing)
+- Saying yes to everything at work
+- Comparing myself to others' career progression
+
+REFLECTION & GROWTH:
+
+Areas of Growth (Past 5 Years):
+- Work-life balance significantly improved
+- Better at setting boundaries
+- More confident in leadership abilities
+- Improved communication skills
+- Better listener and more empathetic
+- Less stressed about career progression
+- More present with family
+
+Current Challenges:
+- Managing time between all commitments
+- Staying consistent with personal habits (meditation, guitar)
+- Sometimes overcommitting at work
+- Balance between being present and documenting memories
+- Letting go of control and trusting others
+
+Areas for Improvement:
+- Patience (especially when stressed)
+- Public speaking confidence (getting better)
+- Delegation at work
+- Being fully present (less phone distraction)
+- Saying no more often
+- Self-compassion and not being overly self-critical
+
+Regular Self-Assessment:
+- Monthly review of goals and progress
+- Quarterly reflection on values alignment
+- Annual major life/career assessment
+- Daily gratitude practice (trying to be consistent)
+- Weekly check-in with Sarah on relationship and family
+

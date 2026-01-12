@@ -1,0 +1,142 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.1)
+
+2026-01-11T22:05:16.448-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.MyAiSistant.MyAiSistantApplication   : Starting MyAiSistantApplication using Java 25.0.1 with PID 7401 (/Users/owermaiden/IdeaProjects/MyAiSistant/target/MyAiSistant-1.0-SNAPSHOT.jar started by owermaiden in /Users/owermaiden/IdeaProjects/MyAiSistant)
+2026-01-11T22:05:16.449-05:00 DEBUG 7401 --- [MyAiSistant] [           main] o.o.MyAiSistant.MyAiSistantApplication   : Running with Spring Boot v3.2.1, Spring v6.1.2
+2026-01-11T22:05:16.450-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.MyAiSistant.MyAiSistantApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-01-11T22:05:16.939-05:00  INFO 7401 --- [MyAiSistant] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-11T22:05:16.958-05:00  INFO 7401 --- [MyAiSistant] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 1 JPA repository interface.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (jar:nested:/Users/owermaiden/IdeaProjects/MyAiSistant/target/MyAiSistant-1.0-SNAPSHOT.jar/!BOOT-INF/lib/tomcat-embed-core-10.1.17.jar!/)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+2026-01-11T22:05:17.277-05:00  INFO 7401 --- [MyAiSistant] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-01-11T22:05:17.283-05:00  INFO 7401 --- [MyAiSistant] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-11T22:05:17.283-05:00  INFO 7401 --- [MyAiSistant] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.17]
+2026-01-11T22:05:17.294-05:00  INFO 7401 --- [MyAiSistant] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-01-11T22:05:17.294-05:00  INFO 7401 --- [MyAiSistant] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 805 ms
+2026-01-11T22:05:17.436-05:00  INFO 7401 --- [MyAiSistant] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-11T22:05:17.464-05:00  INFO 7401 --- [MyAiSistant] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.1.Final
+2026-01-11T22:05:17.478-05:00  INFO 7401 --- [MyAiSistant] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-01-11T22:05:17.577-05:00  INFO 7401 --- [MyAiSistant] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-11T22:05:17.589-05:00  INFO 7401 --- [MyAiSistant] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-11T22:05:17.718-05:00  INFO 7401 --- [MyAiSistant] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1dbff71c
+2026-01-11T22:05:17.719-05:00  INFO 7401 --- [MyAiSistant] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-11T22:05:17.738-05:00  WARN 7401 --- [MyAiSistant] [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-11T22:05:18.084-05:00  INFO 7401 --- [MyAiSistant] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-11T22:05:18.168-05:00  INFO 7401 --- [MyAiSistant] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-11T22:05:23.833-05:00  INFO 7401 --- [MyAiSistant] [           main] ai.djl.util.Platform                     : Found matching platform from: jar:nested:/Users/owermaiden/IdeaProjects/MyAiSistant/target/MyAiSistant-1.0-SNAPSHOT.jar/!BOOT-INF/lib/tokenizers-0.28.0.jar!/native/lib/tokenizers.properties
+2026-01-11T22:05:24.076-05:00  WARN 7401 --- [MyAiSistant] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-11T22:05:24.398-05:00  INFO 7401 --- [MyAiSistant] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-01-11T22:05:24.432-05:00  INFO 7401 --- [MyAiSistant] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-01-11T22:05:24.444-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.MyAiSistant.MyAiSistantApplication   : Started MyAiSistantApplication in 8.175 seconds (process running for 8.39)
+2026-01-11T22:05:24.489-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 🚀 Starting automatic document ingestion...
+2026-01-11T22:05:24.491-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 📄 Loading document: daily_routine.txt
+2026-01-11T22:05:25.298-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : ✅ Ingested daily_routine.txt (segments: 44)
+2026-01-11T22:05:25.298-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 📄 Loading document: food_dining_preferences.txt
+2026-01-11T22:05:26.055-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : ✅ Ingested food_dining_preferences.txt (segments: 78)
+2026-01-11T22:05:26.055-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 📄 Loading document: goals_values.txt
+2026-01-11T22:05:26.197-05:00  INFO 7401 --- [MyAiSistant] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-11T22:05:26.197-05:00  INFO 7401 --- [MyAiSistant] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-11T22:05:26.198-05:00  INFO 7401 --- [MyAiSistant] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-01-11T22:05:27.084-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : ✅ Ingested goals_values.txt (segments: 75)
+2026-01-11T22:05:27.085-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 📄 Loading document: health_medical.txt
+2026-01-11T22:05:27.374-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : ✅ Ingested health_medical.txt (segments: 30)
+2026-01-11T22:05:27.374-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 📄 Loading document: hobbies_lifestyle.txt
+2026-01-11T22:05:27.828-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : ✅ Ingested hobbies_lifestyle.txt (segments: 49)
+2026-01-11T22:05:27.828-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 📄 Loading document: important_dates_celebrations.txt
+2026-01-11T22:05:28.340-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : ✅ Ingested important_dates_celebrations.txt (segments: 51)
+2026-01-11T22:05:28.341-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 📄 Loading document: personal_profile.txt
+2026-01-11T22:05:28.437-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : ✅ Ingested personal_profile.txt (segments: 10)
+2026-01-11T22:05:28.437-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 📄 Loading document: preferences_likes_dislikes.txt
+2026-01-11T22:05:29.205-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : ✅ Ingested preferences_likes_dislikes.txt (segments: 83)
+2026-01-11T22:05:29.205-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 📄 Loading document: professional_background.txt
+2026-01-11T22:05:29.405-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : ✅ Ingested professional_background.txt (segments: 23)
+2026-01-11T22:05:29.405-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 📄 Loading document: projects_experiences.txt
+2026-01-11T22:05:30.027-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : ✅ Ingested projects_experiences.txt (segments: 71)
+2026-01-11T22:05:30.028-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 📄 Loading document: relationships_social.txt
+2026-01-11T22:05:30.615-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : ✅ Ingested relationships_social.txt (segments: 64)
+2026-01-11T22:05:30.616-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 🎉 Document ingestion complete!
+2026-01-11T22:05:30.616-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 📊 Total documents loaded: 11
+2026-01-11T22:05:30.616-05:00  INFO 7401 --- [MyAiSistant] [           main] o.o.M.service.DocumentLoaderService      : 📊 Total segments stored: 578
+2026-01-11T22:05:53.002-05:00  INFO 7401 --- [MyAiSistant] [nio-8080-exec-3] o.ower.MyAiSistant.service.RagService    : 🔍 RAG Query: what i should eat today?
+2026-01-11T22:05:53.003-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-3] o.o.MyAiSistant.service.DocumentService  : 🔍 Searching for documents matching: what i should eat today?
+2026-01-11T22:05:53.144-05:00  INFO 7401 --- [MyAiSistant] [nio-8080-exec-3] o.o.MyAiSistant.service.DocumentService  : 📊 Found 5 matches (maxResults: 5, minScore: 0.6)
+2026-01-11T22:05:53.145-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-3] o.o.MyAiSistant.service.DocumentService  :    Match 1: score=0.8163256049156189, text=Lunch Preferences:
+- Salad with grilled chicken or salmon (work lunch)
+- Leftove...
+2026-01-11T22:05:53.145-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-3] o.o.MyAiSistant.service.DocumentService  :    Match 2: score=0.8163256049156189, text=Lunch Preferences:
+- Salad with grilled chicken or salmon (work lunch)
+- Leftove...
+2026-01-11T22:05:53.145-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-3] o.o.MyAiSistant.service.DocumentService  :    Match 3: score=0.7747811377048492, text=Healthy Snacks:
+- Almonds and mixed nuts
+- Apple with almond butter
+- Greek yogu...
+2026-01-11T22:05:53.145-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-3] o.o.MyAiSistant.service.DocumentService  :    Match 4: score=0.7747811377048492, text=Healthy Snacks:
+- Almonds and mixed nuts
+- Apple with almond butter
+- Greek yogu...
+2026-01-11T22:05:53.145-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-3] o.o.MyAiSistant.service.DocumentService  :    Match 5: score=0.7745191156864166, text=- Smoothie bowl (post-workout favorite)
+- Coffee and banana before morning runs
+...
+2026-01-11T22:05:53.145-05:00  INFO 7401 --- [MyAiSistant] [nio-8080-exec-3] o.ower.MyAiSistant.service.RagService    : 📚 Retrieved 5 relevant document segments
+2026-01-11T22:05:53.145-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-3] o.ower.MyAiSistant.service.RagService    :    Segment 1: Lunch Preferences:
+- Salad with grilled chicken or salmon (work lunch)
+- Leftover dinner from night ...
+2026-01-11T22:05:53.145-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-3] o.ower.MyAiSistant.service.RagService    :    Segment 2: Lunch Preferences:
+- Salad with grilled chicken or salmon (work lunch)
+- Leftover dinner from night ...
+2026-01-11T22:05:53.145-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-3] o.ower.MyAiSistant.service.RagService    :    Segment 3: Healthy Snacks:
+- Almonds and mixed nuts
+- Apple with almond butter
+- Greek yogurt
+- String cheese (...
+2026-01-11T22:05:53.145-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-3] o.ower.MyAiSistant.service.RagService    :    Segment 4: Healthy Snacks:
+- Almonds and mixed nuts
+- Apple with almond butter
+- Greek yogurt
+- String cheese (...
+2026-01-11T22:05:53.145-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-3] o.ower.MyAiSistant.service.RagService    :    Segment 5: - Smoothie bowl (post-workout favorite)
+- Coffee and banana before morning runs
+- Weekend brunch: Eg...
+2026-01-11T22:07:52.954-05:00  INFO 7401 --- [MyAiSistant] [nio-8080-exec-6] o.ower.MyAiSistant.service.RagService    : 🔍 RAG Query: when is Emma's birthday?
+2026-01-11T22:07:52.955-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-6] o.o.MyAiSistant.service.DocumentService  : 🔍 Searching for documents matching: when is Emma's birthday?
+2026-01-11T22:07:53.224-05:00  INFO 7401 --- [MyAiSistant] [nio-8080-exec-6] o.o.MyAiSistant.service.DocumentService  : 📊 Found 5 matches (maxResults: 5, minScore: 0.6)
+2026-01-11T22:07:53.224-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-6] o.o.MyAiSistant.service.DocumentService  :    Match 1: score=0.8586597740650177, text=- Emma (Daughter): March 8, 2019 (Age: 7, turning 8 in March 2026)
+  * Celebrati...
+2026-01-11T22:07:53.224-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-6] o.o.MyAiSistant.service.DocumentService  :    Match 2: score=0.8586597740650177, text=- Emma (Daughter): March 8, 2019 (Age: 7, turning 8 in March 2026)
+  * Celebrati...
+2026-01-11T22:07:53.224-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-6] o.o.MyAiSistant.service.DocumentService  :    Match 3: score=0.8397425711154938, text=March 2026:
+- March 8: Emma's 8th birthday party (start planning!)
+- March 15: J...
+2026-01-11T22:07:53.224-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-6] o.o.MyAiSistant.service.DocumentService  :    Match 4: score=0.8397425711154938, text=March 2026:
+- March 8: Emma's 8th birthday party (start planning!)
+- March 15: J...
+2026-01-11T22:07:53.224-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-6] o.o.MyAiSistant.service.DocumentService  :    Match 5: score=0.8173603722723825, text=Daughter - Emma Rose Anderson:
+- Born: March 8, 2019 (Age: 7, turning 8 in March...
+2026-01-11T22:07:53.224-05:00  INFO 7401 --- [MyAiSistant] [nio-8080-exec-6] o.ower.MyAiSistant.service.RagService    : 📚 Retrieved 5 relevant document segments
+2026-01-11T22:07:53.224-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-6] o.ower.MyAiSistant.service.RagService    :    Segment 1: - Emma (Daughter): March 8, 2019 (Age: 7, turning 8 in March 2026)
+  * Celebration: Birthday party w...
+2026-01-11T22:07:53.224-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-6] o.ower.MyAiSistant.service.RagService    :    Segment 2: - Emma (Daughter): March 8, 2019 (Age: 7, turning 8 in March 2026)
+  * Celebration: Birthday party w...
+2026-01-11T22:07:53.224-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-6] o.ower.MyAiSistant.service.RagService    :    Segment 3: March 2026:
+- March 8: Emma's 8th birthday party (start planning!)
+- March 15: John's 38th birthday
+...
+2026-01-11T22:07:53.224-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-6] o.ower.MyAiSistant.service.RagService    :    Segment 4: March 2026:
+- March 8: Emma's 8th birthday party (start planning!)
+- March 15: John's 38th birthday
+...
+2026-01-11T22:07:53.227-05:00 DEBUG 7401 --- [MyAiSistant] [nio-8080-exec-6] o.ower.MyAiSistant.service.RagService    :    Segment 5: Daughter - Emma Rose Anderson:
+- Born: March 8, 2019 (Age: 7, turning 8 in March 2026)
+- Grade: 2nd ...
+2026-01-11T22:08:44.070-05:00  INFO 7401 --- [MyAiSistant] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-11T22:08:44.099-05:00  INFO 7401 --- [MyAiSistant] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-11T22:08:44.108-05:00  INFO 7401 --- [MyAiSistant] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
