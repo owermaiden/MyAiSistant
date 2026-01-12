@@ -12,6 +12,10 @@ target/
 *.iws
 *.iml
 *.ipr
+.env
+.env.local
+.env.*
+
 
 ### Eclipse ###
 .apt_generated
